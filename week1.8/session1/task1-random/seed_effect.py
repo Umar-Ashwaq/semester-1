@@ -1,7 +1,7 @@
 # See README.md for instructions on what to do this program
 
 import random
-
+# the seed acts as a starting point to randomly generate numbers
 random.seed(10)
 
 num1 = random.randint(1, 100)
